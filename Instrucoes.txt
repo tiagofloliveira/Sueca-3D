@@ -1,0 +1,57 @@
+SUECA 3D
+Versão 1.0   •   Windows 64 bits   •   Godot 4.5.1
+
+Extrai a pasta completa antes de abrir Jogar.cmd. Mantém Motor, CafeDaBica e Jogar.cmd juntos.
+
+MODO DE ECRÃ
+Em «Opções», escolhe o modo de ecrã. A escolha fica guardada neste computador. O jogo mantém a proporção 16:9.
+• Janela normal — janela com barra de título e moldura.
+• Borderless — janela sem moldura. Arrasta pelo topo para mover ou pelos cantos para redimensionar.
+• Fullscreen — ecrã inteiro exclusivo.
+• Windowed Fullscreen — janela sem moldura que ocupa o ecrã inteiro.
+Em «Qualidade 3D», a opção Alta suaviza os contornos ao desenhar a cena com mais resolução. Em computadores mais lentos, escolhe Normal para jogar na resolução da janela.
+
+CRIAR UMA PARTIDA
+Em «O teu nome», escreve até 16 caracteres. O nome aparece por cima da tua personagem para os outros jogadores. Deixa em branco para usar o nome da personagem. Os jogadores controlados pela IA usam sempre o nome da personagem.
+Escolhe a tua personagem e até dois acessórios entre café, pastel de nata, cigarro, tremoços e fino. Os acessórios ficam à esquerda de cada jogador. O cigarro vem com um pequeno cinzeiro. Os tremoços vêm com sal. O fino é um acessório independente e tem o rótulo Super Rock. Clica de novo para retirar um acessório. Cada personagem só pode ocupar um lugar.
+Clica em «Pronto» e depois em «Iniciar partida» para jogar sozinho ou espera pelos teus amigos. A IA ocupa os lugares livres. Escolhe a equipa A ou B antes de iniciar. Se estiver cheia, clica em «Pedir troca». Um jogador da outra equipa pode aceitar. A pessoa sentada à tua frente faz equipa contigo.
+
+CONVIDAR AMIGOS PELA INTERNET
+Todos devem usar a mesma versão do jogo. Clica em Criar uma partida e aguarda que apareça o código em Sala online. Copia-o com o ícone ao lado e partilha-o em privado com até três amigos. O código tem 6 caracteres, como K7M4Q9, e só vale enquanto a sala estiver aberta. Podes escrevê-lo em minúsculas. O jogo converte as letras em maiúsculas. Os códigos antigos deixaram de funcionar.
+Cada convidado escolhe Entrar numa partida, escreve ou cola o código e clica em Entrar. Escolham as personagens e os acessórios. Cada jogador, incluindo o anfitrião, clica em «Pronto». Quem muda de equipa precisa de confirmar novamente. Quando todos estiverem prontos, o anfitrião pode iniciar a partida. Os lugares vazios ficam para a IA.
+O jogo usa os serviços públicos de teste de foxssake.studio. O Nohub associa o código ao identificador público da sala e o Noray retransmite a partida. Os jogadores fazem ligações de saída por TCP 8890 e 12980, UDP 8809 e pelas portas UDP atribuídas pelo serviço. Não é preciso VPN nem configurar o router para encaminhar portas. O servidor recebe os endereços de ligação e retransmite os dados de jogo. Não há cifragem de ponta a ponta. Só partilhes o código com quem queres convidar.
+O serviço de testes não garante disponibilidade. Redes que bloqueiem UDP podem impedir a ligação. Se falhar, confirma o código e tenta novamente. Os novos convidados só podem entrar antes do início da partida. Para mais informações, consulta https://foxssake.github.io/netfox/latest/hosting/
+Para jogar na mesma rede sem o serviço, escolhe Usar rede local antes de convidar alguém. Os códigos locais começam por L. A procura automática usa difusão UDP na mesma rede IPv4. O jogo usa as portas UDP 37140 a 37155 para jogar e 37156 a 37171 para localizar a sala. Podes sempre iniciar uma partida a solo com a IA.
+
+VOLTAR À PARTIDA
+Se perderes a ligação como convidado, um bot joga por ti. Em «Entrar numa partida», confirma o código da sala e clica em «Entrar». O jogo guarda o código e a chave pessoal da última sala neste perfil do Windows, mesmo que feches o jogo. Usa o mesmo computador e perfil. Se entrares noutra sala como convidado, a nova chave substitui a anterior.
+Recuperas o teu lugar, nome, personagem, acessórios e as cartas que ainda tens. As jogadas do bot contam. Recuperas também o estado dos acessórios da mesa. Quem criou a sala tem de a manter aberta e ligada.
+
+À MESA
+Tens 30 segundos por jogada. Na tua vez, o tempo aparece em baixo. Nas restantes jogadas, aparece junto ao nome de quem está a jogar. O relógio continua durante a ajuda. Se o tempo acabar, o jogo escolhe uma carta válida por ti.
+No canto superior direito, o indicador «Trunfo:» mostra apenas o naipe.
+A folha começa com dez traços. Marcamos por cima da linha e os adversários por baixo. Um risco dá uma bolinha, dois dão «fones» e quatro dão dois arcos encaixados. Depois da última vaza, cada equipa vira as cartas que ganhou e soma os pontos carta a carta. A seguir, a caneta marca o papel.
+Clica numa carta para a jogar. Mantém o botão direito premido e move o rato para olhar em volta.
+F1 abre a ajuda. Volta a carregar na mesma tecla para regressar. Esc permite sair da partida. Se um convidado sair, a IA ocupa o lugar. Se o anfitrião sair, a sala fecha.
+Quem cria a sala clica no resultado para dar a próxima mão. A partida não fica gravada ao sair.
+
+PREPARAÇÃO DA MÃO
+O primeiro jogador baralha, o companheiro parte o baralho e o jogador à direita deste dá as cartas. Os papéis rodam a cada mão. Cada jogador pega no monte quando recebe a décima carta.
+Quem dá vira a carta de cima para determinar o trunfo e fica com as nove restantes na mão. A carta exposta pode ser jogada desde a primeira vaza e conta para a obrigação de assistir ao naipe. Clica nela para a jogar. Se ainda estiver na mesa no fim da terceira vaza, quem deu recolhe-a.
+
+REGRAS
+Joga uma carta do naipe de saída sempre que possível. Podes cortar ou descartar se não tiveres esse naipe. O trunfo mais alto ganha. Sem trunfos ganha a carta mais forte do naipe de saída.
+Ás (11), 7 (10), rei K (4), valete J (3), dama Q (2), 6, 5, 4, 3 e 2 (zero).
+61 a 90 pontos valem um risco, 91 ou mais valem dois. As dez vazas dão bandeira e quatro riscos. Aos 60–60 ninguém marca. A partida joga-se à melhor de 19 riscos. Ganha a primeira dupla a chegar aos 10. A janela de vitória mostra os nomes dos vencedores.
+
+O TEU CAFÉ
+Os acessórios escolhidos na sala definem o que aparece em cada lugar. Os outros jogadores veem a tua personagem comer, beber e fumar. Todos veem as porções que restam e os artigos novos quando chegam à mesa. Só quem fez o pedido vê o empregado a servir. As restantes interações com o café continuam a ser locais.
+Clica na chávena ou no copo para beber. Clica no pastel para dar uma dentada. Clica na taça de tremoços ou no sal para levar um tremoço à boca. Clica no teu cigarro para fumar. Cada café dá dois goles, o fino dá três, o pastel dá duas dentadas e a taça de tremoços dá quatro porções. O que sobrar passa para a mão seguinte.
+Clica na chávena, no copo, no prato ou na taça já vazios para pedir mais. Clica no empregado para repor tudo o que estiver em falta entre os acessórios escolhidos. Podes jogar enquanto esperas.
+
+SOM
+Opções permite ajustar o volume geral, o ambiente e os efeitos (SFX) separadamente. As preferências ficam guardadas neste computador. Durante a partida, clica no letreiro «Sueca 3D» para alternar o ambiente entre normal, baixo e desligado.
+O som da caneta acompanha as marcas no fim da mão e segue o volume dos SFX. A faixa ambiente combina sons de loiça gerados com Sound e efeitos de água, ventilação e vapor. A vista do Cais da Estiva foi criada com geração de imagem. A água, a folhagem, as gaivotas e os balões de papel são animados em tempo real no Godot.
+
+PROJETO
+Abre Motor/Godot.exe e importa CafeDaBica/project.godot para editar. A cena inicial é Menu.tscn. O motor Godot está incluído sob licença MIT. Consulta os avisos na pasta Motor.

@@ -1,0 +1,19 @@
+config_version=5
+[application]
+config/name="Sueca 3D"
+config/version="1.0"
+; Preserve the preferences directory used by earlier Windows versions.
+config/use_custom_user_dir=true
+config/custom_user_dir_name="Godot/app_userdata/Sueca — Café da Bica"
+run/main_scene="res://Menu.tscn"
+[display]
+window/size/viewport_width=1440
+window/size/viewport_height=810
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+[rendering]
+renderer/rendering_method="gl_compatibility"
+anti_aliasing/quality/msaa_3d=2
+environment/defaults/default_clear_color=Color(0.55,0.78,0.91,1)
